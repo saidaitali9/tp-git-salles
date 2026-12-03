@@ -1,2 +1,2 @@
-Projet de reservation des salles
+Une reservation peut etre annulee par un utilisateur.
 
